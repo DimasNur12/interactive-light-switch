@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodingLampu AlaGua</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white flex flex-col min-h-screen">
+
+  <!-- Navbar -->
+  <header class="bg-gray-800 shadow-lg p-4 text-center text-2xl font-bold">
+   CodingLampu 
+  </header>
+
+  <!-- Main content -->
+  <main class="flex-1 flex flex-col items-center justify-center gap-10 p-6">
+
+    <!-- Lamp Section -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 w-full max-w-4xl">
+      <!-- Lamp 1 -->
+      <div class="lampu-container text-center">
+        <img src="asset/image/off.gif" alt="Lampu 1" id="lampu1" class="lampu-img mx-auto transition duration-500" />
+        <div class="mt-4 flex gap-2 justify-center">
+          <button onclick="saklar('on', 1)" class="btn-on">NYALAKAN</button>
+          <button onclick="saklar('off', 1)" class="btn-off">MATIKAN</button>
+        </div>
+      </div>
+
+      <!-- Lamp 2 -->
+      <div class="lampu-container text-center">
+        <img src="asset/image/off.gif" alt="Lampu 2" id="lampu2" class="lampu-img mx-auto transition duration-500" />
+        <div class="mt-4 flex gap-2 justify-center">
+          <button onclick="saklar('on', 2)" class="btn-on">NYALAKAN</button>
+          <button onclick="saklar('off', 2)" class="btn-off">MATIKAN</button>
+        </div>
+      </div>
+
+      <!-- Lamp 3 -->
+      <div class="lampu-container text-center">
+        <img src="asset/image/off.gif" alt="Lampu 3" id="lampu3" class="lampu-img mx-auto transition duration-500" />
+        <div class="mt-4 flex gap-2 justify-center">
+          <button onclick="saklar('on', 3)" class="btn-on">NYALAKAN</button>
+          <button onclick="saklar('off', 3)" class="btn-off">MATIKAN</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Control Buttons -->
+    <div class="flex flex-wrap gap-4 justify-center mt-6">
+      <button onclick="semuaLampu('on')" class="btn-on">NYALAKAN SEMUA</button>
+      <button onclick="semuaLampu('off')" class="btn-off">MATIKAN SEMUA</button>
+      <button onclick="randomLampu()" class="btn-random">RANDOM</button>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 p-4 text-center text-sm">
+    © 2025 DimasNur | Praktisi
+  </footer>
+
+  <script src="saklar.js"></script>
+</body>
+</html>

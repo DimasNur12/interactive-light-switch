@@ -1,0 +1,46 @@
+/* Animasi smooth fade */
+.lampu-img {
+  width: 150px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.1);
+}
+
+.btn-on {
+  background-color: #22c55e;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+.btn-on:hover {
+  background-color: #16a34a;
+  transform: scale(1.05);
+}
+
+.btn-off {
+  background-color: #ef4444;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+.btn-off:hover {
+  background-color: #b91c1c;
+  transform: scale(1.05);
+}
+
+.btn-random {
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+.btn-random:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
